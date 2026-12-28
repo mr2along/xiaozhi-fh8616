@@ -1,0 +1,9 @@
+{
+  "socket": "/mnt/sd/home_rover/run/gpio-mcp.sock",
+  "gpio_sysfs": "/sys/class/gpio",
+  "allow_all": false,
+  "allowed_gpio_ids": [],
+  "reserved_gpio_ids": [],
+  "max_gpio_id": 255,
+  "allow_export": false
+}
