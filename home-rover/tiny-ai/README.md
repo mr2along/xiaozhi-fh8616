@@ -16,7 +16,7 @@ Audio front-end is separate. The existing DS-CNN keyword-spotting experiment is 
 
 ## Runtime contract
 
-Input: UTF-8 Vietnamese text from either a local restricted recognizer or XiaoZhi Cloud.
+Input: normalized ASCII command text / intent tokens. The v1 C baseline does not transliterate accented Vietnamese UTF-8. Offline speech must map a restricted Vietnamese vocabulary to command IDs before this classifier; cloud ASR text needs a Vietnamese normalization adapter before calling it.
 Output: JSON object with intent, confidence-like rule score, entity slots, and requires_confirmation.
 The output is a proposal only. Safety Manager must independently validate every action.
 
