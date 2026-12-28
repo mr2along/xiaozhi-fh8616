@@ -1,0 +1,18 @@
+{
+ "schema_version": 1,
+ "device": {"name":"home-rover-fh8616","soc":"Fullhan FH8616","cpu":"ARMv6L","kernel":"4.9.129","userspace":"uClibc; exact ABI pending"},
+ "services": {
+  "rtsp":{"enabled":false,"port":8554},
+  "onvif":{"enabled":false,"port":6688},
+  "vision_server":{"enabled":false,"endpoint":""},
+  "xiaozhi_gateway":{"enabled":false,"endpoint":""},
+  "home_assistant":{"enabled":false,"endpoint":""}
+ },
+ "hardware": {
+  "gpio":{"backend":"disabled","allowlist":[],"allow_export":false},
+  "ptz":{"backend":"disabled","profile_token":""},
+  "audio":{"backend":"disabled"},
+  "motion":{"backend":"disabled","max_linear_mm_s":0,"max_angular_mrad_s":0}
+ },
+ "safety":{"require_physical_estop":true,"motion_timeout_ms":500,"stop_on_vision_loss":true,"auto_resume_after_reconnect":false}
+}
